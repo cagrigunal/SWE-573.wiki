@@ -1,1 +1,2 @@
-# First thing to do is to get a developer account
+# Twitter API research
+* Get a developer account
