@@ -9,8 +9,10 @@
               -Mostly reading different articles and docs on developer page of Twitter.
 
 ## Week 2
-### Task : Decide Project idea and make more research on Twitter API and git.
+### Task : Decide Project idea and make more research on Twitter API and git.And decide on a project to start.
              -Learned basic git commands
+             -Project is going to be about matching tweets about certain stocks and compare them with their values 
+             on stock market.
 ### Duration : 
               -2 hours
 ### Type of Work: 
