@@ -13,3 +13,7 @@ https://www.git-tower.com/blog/git-cheat-sheet
 -**git commit** permanently stores file changes from the staging area in the repository
 
 -**git log** shows a list of all previous commits
+
+-**git clone** copies the given repository
+
+
