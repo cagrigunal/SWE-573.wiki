@@ -1,2 +1,2 @@
 # SWE 573 Assignment
-![](https://imgur.com/a/FiiQod2)
+![Mock up](https://i.imgur.com/0LkKDCP.png)
