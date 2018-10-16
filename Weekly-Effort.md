@@ -19,7 +19,8 @@
               -Following tutorials and articles on different websites. i.e. - codecademy.com
 
 ## Week 3
-### Task :   -Wrote requirements and design a mock up page.
+### Task :   
+             -Wrote requirements and design a mock up page.
              -Learn Django
              -Create an app within developer.twitter.com and more research on Twitter API
              -Read previous research papers on Twitter - Stock market relationship
