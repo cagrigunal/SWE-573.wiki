@@ -22,3 +22,11 @@ locations
 
 count
 
+To do So with Python
+1. Generate Twitter credentials
+2. Create the StreamListener class using tweepy
+3. Save tweets into an SQL database
+
+
+
+
