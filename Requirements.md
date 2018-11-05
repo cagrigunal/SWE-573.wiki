@@ -1,11 +1,11 @@
-## 1. Finding out relation between tweets about stocks and stock prices according to user input
+
+1. A user should be able to enter shortcut of a certain stock
+2. A user should be able to see relevant tweets about the stock that entered
+3. A user should be able to see price charts of relevant stock
+4. A user should be able to see charts of tweet numbers of the relevant stock
+5. A user should be able to see how many positive and negative tweets sent within the chart above
+6. The system should be able to categorize positive and negative tweets about the relevant stock
+7. The system should be able to record tweets from stream of all stocks
+
            
-### 1.1 - Fetching and recording tweets about stocks and stock prices
-     1.1.1 - Fetching tweets about stocks 
-     1.1.2 - Fetching stock prices
-### 1.2 - Finding out keywords that is important to record
-     1.2.1 - Separate positive and negative sentiments 
-     1.2.2 - Separate regular tweets and tweets about stocks
-### 1.3 - User should be able to find the stock and see the charts about its price and tweet sentiments
-     1.3.1 - User inputs stock abbreviation 
-     1.3.2 - Show charts of positive negative tweets and stock prices
+
