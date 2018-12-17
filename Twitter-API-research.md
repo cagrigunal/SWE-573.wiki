@@ -31,8 +31,8 @@ To do So with Python
 
 Below code streams tweets using tweepy library
 
-
-`class StdOutListener(StreamListener):
+> 
+class StdOutListener(StreamListener):
     """ A listener handles tweets that are received from the stream.
     This is a basic listener that just prints received tweets to stdout.
     """
@@ -78,7 +78,7 @@ def nested():
     auth.set_access_token(access_token, access_token_secret)
     stream = Stream(auth, l, tweet_mode='extended')
    
-    stream.filter(track=['asels'], is_async=True)`
+    stream.filter(track=['asels'], is_async=True)
 
-
+> 
 
