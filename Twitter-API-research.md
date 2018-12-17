@@ -74,8 +74,8 @@ class StdOutListener(StreamListener):
     def on_error(self, status_code):
         if status_code == 420:
             return False
- 
-
+`
+`
 
  l = StdOutListener()
     auth = OAuthHandler(consumer_key, consumer_secret)
@@ -84,5 +84,5 @@ class StdOutListener(StreamListener):
    
     stream.filter(track=['asels'], is_async=True)
 
-`
+
 
