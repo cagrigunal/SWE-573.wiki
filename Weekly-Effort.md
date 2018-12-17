@@ -26,3 +26,12 @@
              -Read previous research papers on Twitter - Stock market relationship
 ### Duration : 
               -3.5 hours
+
+
+## Week 4
+### Task :   
+             -Fix requirements.
+             -Start using tweepy
+             -Start using sqlite 
+### Duration : 
+              -2.5 hours
