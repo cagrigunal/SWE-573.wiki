@@ -41,15 +41,15 @@ Below code streams tweets using tweepy library
   ``  """ A listener handles tweets that are received from the stream.``
    `` This is a basic listener that just prints received tweets to stdout.``
   ``  """ ``
-    def on_status(self, status):
-        text = ''
-        # Try for extended text of an original tweet, if RT'd (REST API)
-        try: text = status.retweeted_status['full_text']
-        except:
-            # Try for extended text of an original tweet (streamer)
-            try: text = status.extended_tweet['full_text']
-            except:
-                # Try for extended text of an original tweet (REST API)
+   `` def on_status(self, status):``
+    ``    text = '' ``
+      ``  # Try for extended text of an original tweet, if RT'd (REST API)``
+      ``  try: text = status.retweeted_status['full_text'] ``
+      ``  except: ``
+      ``      # Try for extended text of an original tweet (streamer)``
+      ``      try: text = status.extended_tweet['full_text']``
+      ``      except:``
+      ``          # Try for extended text of an original tweet (REST API)``
                 try: text = status.full_text
                 except:
                     # Try for basic text of original tweet if RT'd 
