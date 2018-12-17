@@ -50,29 +50,29 @@ Below code streams tweets using tweepy library
       ``      try: text = status.extended_tweet['full_text']``
       ``      except:``
       ``          # Try for extended text of an original tweet (REST API)``
-                try: text = status.full_text
-                except:
-                    # Try for basic text of original tweet if RT'd 
-                    try: text = status.retweeted_status['text']
-                    except:
-                        # Try for basic text of an original tweet
-                        try: text = status.text
-                        except: 
-                            # Nothing left to check for
-                            text = ''
+      ``          try: text = status.full_text``
+      ``          except:``
+      ``              # Try for basic text of original tweet if RT'd ``
+      ``              try: text = status.retweeted_status['text']``
+      ``             except:``
+      ``                 # Try for basic text of an original tweet``
+      ``                  try: text = status.text``
+      ``                  except: ``
+      ``                      # Nothing left to check for``
+      ``                      text = ''``
         
         
-        if(status.lang!='de'):
-            #print(status.lang)
+      ``  if(status.lang!='de'):``
+           `` #print(status.lang)``
             
-            t = Tweet(tweet_text=status.text, pub_date=timezone.now())
-            t.save()
+           `` t = Tweet(tweet_text=status.text, pub_date=timezone.now())``
+           `` t.save()``
        
-        return True
+       `` return True``
 
-    def on_error(self, status_code):
-        if status_code == 420:
-            return False
+   `` def on_error(self, status_code):``
+     ``   if status_code == 420:``
+         ``   return False``
 
 
  l = StdOutListener()
