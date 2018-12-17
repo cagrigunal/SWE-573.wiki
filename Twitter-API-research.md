@@ -70,9 +70,9 @@ Below code streams tweets using tweepy library
        
        `` return True``
 
-   `` def on_error(self, status_code):``
-     ``   if status_code == 420:``
-         ``   return False``
+   `` def on_error(self, status_code):
+        if status_code == 420:
+            return False``
 
 
  l = StdOutListener()
