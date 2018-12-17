@@ -1,5 +1,5 @@
 
-### Get a developer account
+ Get a developer account
 - It takes more than a week to get approval from Twitter.
 
 -With post request from your program with the below parameters, you can constantly watch the tweets you would like to record or follow.
@@ -71,8 +71,6 @@ class StdOutListener(StreamListener):
 
 
 def nested():
-    #response = json.loads(requests.get("https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&symbol=MSFT&apikey=OMBGDV75LSVPD38K").text)
-    #print(response)
     l = StdOutListener()
     auth = OAuthHandler(consumer_key, consumer_secret)
     auth.set_access_token(access_token, access_token_secret)
